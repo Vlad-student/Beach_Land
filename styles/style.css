@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    height: 100vh;
+
+    background-image: url("https://viktoriia-fcodetc.github.io/fullscreen-landing-hw/imgs/beachshowcase.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    text-align: center;
+    padding-top: 400px;
+    line-height: 2;
+    color: #91623c;
+}
+
+.header_title {
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.header_desc {
+    font-size: 20px;
+}
+
+.header_button {
+    padding: 20px 30px;
+    margin-top: 20px;
+    text-transform: capitalize;
+    border-radius: 5px;
+    font-size: 20px;
+    background: none;
+    color: #91623c;
+}
+
